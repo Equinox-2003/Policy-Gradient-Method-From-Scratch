@@ -1,0 +1,87 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+venv/
+.venv
+
+# uv
+.uv/
+.venv
+
+# uv cache
+__pycache__/
+*.pyc
+__pycache__/
+
+# REINFORCE venv (你当前的大目录)
+Policy-RL/
+
+# Checkpoints and plots (保留必要的输出目录)
+checkpoints/
+plots/
+
+# Logs
+*.log
+REINFORCE/REINFORCE.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Temporary files
+.temp/
+temp/
+*.tmp
+
+# Compiled files
+*.dll
+*.exe
+*.so
+*.pyd
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Git
+.gitignore
+README.md
+LICENSE
